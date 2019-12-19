@@ -5,3 +5,4 @@
 |alloyfinger|||[doc](http://www.alloyteam.com/2016/05/super-small-web-gesture-library-alloyfinger-released/)|手势支持|
 |markdown-to-jsx|[npm](https://www.npmjs.com/package/markdown-to-jsx)|||markdown 组件化扩展|
 |markdown-it|||[doc](https://github.com/markdown-it/markdown-it)|markdown 渲染|
+|rmc-picker|[npm](https://www.npmjs.com/package/rmc-picker)|[demo](http://react-component.github.io/m-picker/examples/multi-picker.html)|[doc](http://react-component.github.io/m-picker/)|用于实现多列滚动选择器 Picker|
