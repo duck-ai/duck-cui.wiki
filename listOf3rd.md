@@ -8,3 +8,4 @@
 |rmc-picker|[npm](https://www.npmjs.com/package/rmc-picker)|[demo](http://react-component.github.io/m-picker/examples/multi-picker.html)|[doc](http://react-component.github.io/m-picker/)|用于实现多列滚动选择器 Picker|import<br/>copy css|
 |github-markdown-css|||[doc](https://github.com/sindresorhus/github-markdown-css)|github 风格 markdown 样式<br/>以拷贝文件的方式使用|copy css|
 |prismjs|||[doc](https://prismjs.com/)|代码着色|import<br/>import css<br/>change webpack config|
+|react-image|[npm](https://www.npmjs.com/package/react-image)|||图片加载|
