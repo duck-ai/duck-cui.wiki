@@ -9,3 +9,4 @@
 |github-markdown-css|||[doc](https://github.com/sindresorhus/github-markdown-css)|github 风格 markdown 样式<br/>以拷贝文件的方式使用|copy css|
 |prismjs|||[doc](https://prismjs.com/)|代码着色|import<br/>import css<br/>change webpack config|
 |react-image|[npm](https://www.npmjs.com/package/react-image)|||图片加载|
+|uuid|[npm](https://www.npmjs.com/package/uuid)|||随机ID生成
