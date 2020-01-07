@@ -11,3 +11,4 @@
 |react-image|[npm](https://www.npmjs.com/package/react-image)|||图片加载|
 |uuid|[npm](https://www.npmjs.com/package/uuid)|||随机 ID 生成
 |react-textarea-autosize|[npm](https://www.npmjs.com/package/react-textarea-autosize)|||输入框|
+|svg.js|[npm](https://www.npmjs.com/package/svgjs)|||SVG 绘图和交互
